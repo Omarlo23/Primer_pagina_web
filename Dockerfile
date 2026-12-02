@@ -1,5 +1,7 @@
 FROM nginx:alpine
 
-COPY frontend/ /usr/share/nginx/html/
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 
-EXPOSE 80
+COPY frontend/ /data/up1/
+
+EXPOSE 8080
